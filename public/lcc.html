@@ -356,21 +356,6 @@
 				{ id: 9, label: "5° año\n2° cuatrimestre" }
 			];
 
-			const cursadas = [
-				"RPA",
-				"ALGEBRA",
-				"AM1",
-				"IPOO",
-				"LFyA",
-				"ESTRUCTURAS",
-				"TdC",
-				"TdP",
-				"ORGA",
-				"LCC",
-				"AyDS",
-				"ARQUI",
-				"MECC",
-			]
 			const materias = [
 				{ id: "RPA", name: "Resolución de Problemas y Algoritmos", row: 0, col: 2, nota: 8 },
 				{ id: "ALGEBRA", name: "Elementos de Álgebra y de Geometría", row: 0, col: 3, nota: 7 },
@@ -399,6 +384,8 @@
 				{ id: "WEB", name: "Ingeniería de Aplicaciones Web", row: 8, col: 3 },
 				{ id: "TESIS", name: "Tesis de Licenciatura", row: 9, col: 4, extra: "3° año aprobado" }
 			];
+			
+			const cursadas = materias.filter(m => m.nota).map(m => m.id).concat([]);
 
 			const edges = [
 				["RPA", "IPOO"], ["ALGEBRA", "IPOO"],
